@@ -3,6 +3,8 @@
 A reusable AI-video formula that keeps one original character
 identical across every shot: identity anchors first, then a fixed
 shot template, continuity rules, sound, QC, and quick fixes.
+Revision note (2026-12-14): comment-only touch-up, entry unchanged.
+Approved for submission 2026-12-14; wording left exactly as reviewed.
 """
 import os
 
